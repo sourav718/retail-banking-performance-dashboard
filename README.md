@@ -130,11 +130,11 @@ The workbook contains **8 analysis sheets**, with a dedicated **ReadMe** workshe
 
 ```text
 retail-banking-performance-dashboard/
-│
 ├── README.md
+├── LICENSE
+├── .gitignore
 ├── Retail_Banking_Analysis.pbix
 ├── Retail_Banking_Dashboard_Data.xlsx
-│
 └── screenshots/
     ├── 01-executive-dashboard.png
     ├── 02-customer-analytics.png
